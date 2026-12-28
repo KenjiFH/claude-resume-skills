@@ -1,0 +1,10 @@
+{"name":"Jordan Reyes","contact":"jordan.reyes@example.com · (555) 014-2837 · github.com/jreyes-example · Sacramento, CA","pages":1,
+"sections":[
+{"title":"Education","entries":[{"heading":"**Northvale State University**, B.S. Computer Science · Expected May 2027","lines":["GPA: 3.24 · Computer Science Club · Coursework: Algorithms, Databases, Operating Systems"]}]},
+{"title":"Skills","entries":[{"lines":["**Languages:** Java, Python, JavaScript, C++, SQL, HTML/CSS","**Tools:** Git, React, Node.js, MySQL, VS Code, Linux, Microsoft Office"]}]},
+{"title":"Experience","entries":[
+ {"heading":"**Software Engineering Intern**, Brightpath Logistics · June – August 2026","bullets":["Worked on an internal dashboard using React and Node.js","Fixed bugs, added requested features and joined code reviews"]},
+ {"heading":"**IT Help Desk Assistant**, Northvale State University · September 2024 – May 2026","bullets":["Helped students and staff with password, Wi-Fi and software problems","Responsible for logging about 15 support tickets per week"]}]},
+{"title":"Projects","entries":[
+ {"heading":"**Study Group Finder** · React, Node.js, MySQL","bullets":["Built a web app with two classmates that matches students by course and availability","Created the login page and database tables"]},
+ {"heading":"**Personal Budget Tracker** · Python","bullets":["Made a command-line program that saves expenses to CSV and shows monthly totals"]}]}]}

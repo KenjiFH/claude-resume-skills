@@ -1,0 +1,3 @@
+# resume-toolkit
+
+Two Claude skills for job applications. **resume-impact-writer** finds resume bullets that lack results, scale or specifics, asks targeted questions instead of inventing numbers, shows every proposed change with its source, and builds an ATS-friendly PDF only after approval (`skills/resume-impact-writer/scripts/build_resume.py`). **company-research-brief** builds a short, sourced brief on the hiring company named in a job posting, which the resume skill uses for emphasis and wording, never as claims about the candidate. See the repository README for install steps and examples.
