@@ -1,24 +1,21 @@
-# Resume Toolkit for Claude
-
-Claude skills that strengthen your resume **without inventing anything**.
-
-- **resume-impact-writer** finds bullets that lack results, scale or specifics, asks quick multiple-choice questions to fill the gaps, shows every change with its source, and builds an ATS-friendly PDF only after you approve.
-- **company-research-brief** researches the company named in a job posting so the resume can be tailored to it, using sourced facts only.
-
 ## Install
 
-**claude.ai, from chat (quickest)**: in a chat, say *"Install the skills from https://github.com/KenjiFH/claude-resume-skills"*, then save the cards Claude shows. The PDF builder script downloads itself the first time it's needed.
+### Option 1: From a chat (quickest)
 
-**claude.ai, by upload**: upload each zip from the latest release at claude.ai/plugins, then **Add**, then **Upload plugin**.
+In a chat on claude.ai, say:
+
+> Install the skills from https://github.com/KenjiFH/claude-resume-skills
+
+Then select **Save** on each card Claude shows. The PDF builder script downloads itself the first time it's needed.
+
+### Option 2: Upload the zip files
+
+1. Download `resume-impact-writer.zip` and `company-research-brief.zip` from the [latest release](https://github.com/KenjiFH/claude-resume-skills/releases/latest). Don't unzip them.
+2. Go to [claude.ai/plugins](https://claude.ai/plugins).
+3. Select **Add**, then **Upload plugin**.
+4. Choose `resume-impact-writer.zip`, then repeat steps 3–4 for `company-research-brief.zip`.
+5. Check that both skills are turned on under **Your plugins**.
+
+> **Requirements:** On individual plans, turn on **Settings › Capabilities › Code execution and file creation**. On Team and Enterprise plans, your organization must allow members to upload plugins. If the upload option is missing, ask an owner.
 
 Only install skills from sources you trust. Claude shows each skill's instructions on the card before you save it.
-
-## Use
-
-> Use resume-impact-writer on my_resume.pdf for this job posting: …
-
-To try it, use the made-up test resume in `examples/`.
-
-## License
-
-MIT
