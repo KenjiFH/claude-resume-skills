@@ -7,13 +7,7 @@ Claude skills that strengthen your resume **without inventing anything**.
 
 ## Install
 
-**Claude Code**
-```bash
-claude plugin marketplace add <your-github-user>/resume-skills
-claude plugin install resume-toolkit@your-name-resume-skills
-```
-
-**claude.ai, from chat (quickest)**: in a chat, say *"Install the skills from https://github.com/<your-github-user>/resume-skills"*, then save the cards Claude shows. The PDF builder script downloads itself the first time it's needed.
+**claude.ai, from chat (quickest)**: in a chat, say *"Install the skills from https://github.com/KenjiFH/claude-resume-skills"*, then save the cards Claude shows. The PDF builder script downloads itself the first time it's needed.
 
 **claude.ai, by upload**: upload each zip from the latest release at claude.ai/plugins, then **Add**, then **Upload plugin**.
 
