@@ -18,4 +18,4 @@ Then select **Save** on each card Claude shows. The PDF builder script downloads
 
 > **Requirements:** On individual plans, turn on **Settings › Capabilities › Code execution and file creation**. On Team and Enterprise plans, your organization must allow members to upload plugins. If the upload option is missing, ask an owner.
 
-Only install skills from sources you trust. Claude shows each skill's instructions on the card before you save it.
+Only install skills from sources you trust. Claude shows each skill's instructions on the card before you save it.You can ask claude to audit this skill, it includes one python script which only creates a new pdf.
